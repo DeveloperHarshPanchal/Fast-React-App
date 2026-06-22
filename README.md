@@ -2,7 +2,7 @@
 
 A modern pizza ordering application built with **React 19**, **React Router 7**, **Redux Toolkit**, **Vite**, and **Tailwind CSS**. Users can browse pizzas, manage their cart, place orders, and track existing orders using unique order IDs.
 
-Your site is live at 🚀 https://developerharshpanchal.github.io/Fast-React-App/
+* site is live at🚀 https://developerharshpanchal.github.io/Fast-React-App/
 ---
 
 ## ✨ Features
