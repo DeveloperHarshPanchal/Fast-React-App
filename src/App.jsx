@@ -44,7 +44,9 @@ const router = createBrowserRouter([
       },
     ],
   },
-]);
+], {
+    basename: "/Fast-React-App",
+  });
 
 function App() {
   return <RouterProvider router={router} />;
