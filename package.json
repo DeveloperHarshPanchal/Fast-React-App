@@ -2,6 +2,7 @@
   "name": "fast-react-shop",
   "private": true,
   "version": "0.0.0",
+  "homepage": "https://developerharshpanchal.github.io/Fast-React-App",git
   "type": "module",
   "scripts": {
    "dev": "vite",
@@ -31,6 +32,6 @@
     "tailwindcss": "^3.4.17",
     "vite": "^5.4.10"
   },
-  "homepage": "https://github.com/DeveloperHarshPanchal/Fast-React-App"
+  "homepage": "https://developerharshpanchal.github.io/Fast-React-App"
 
 }
